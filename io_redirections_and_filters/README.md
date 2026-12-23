@@ -20,3 +20,4 @@
 19-AZ: replaces all A with Z and all c with e from the input.
 20-hiago: removes all letters c and C from the input.
 21-reverse: reverses its input.
+22-users_and_homes: displays all users and their home directories, sorted by users.
