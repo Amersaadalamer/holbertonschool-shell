@@ -17,3 +17,4 @@
 16-whatsnext: displays lines containing root and the 3 lines after them in /etc/passwd.
 17-hidethisword: displays lines of /etc/passwd that do not contain bin.
 18-letteronly: displays lines of /etc/ssh/sshd_config starting with a letter.
+19-AZ: replaces all A with Z and all c with e from the input.
